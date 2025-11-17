@@ -1,7 +1,7 @@
 # Breast Cancer Recurrence Predictor 🎗️
 
 ![Class Distribution](class_distribution.png)
-*Figure: The dataset shows a significant imbalance between no-recurrence and recurrence events, necessitating advanced sampling techniques.*
+The dataset shows a significant imbalance between no-recurrence and recurrence events, necessitating advanced sampling techniques.*
 
 ## 📖 Overview
 This project aims to predict whether a patient will experience a recurrence of breast cancer based on various clinical and pathological factors. 
