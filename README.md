@@ -1,6 +1,7 @@
 # Breast Cancer Recurrence Predictor 🎗️
 
 ![Class Distribution](class_distribution.png)
+
 The dataset shows a significant imbalance between no-recurrence and recurrence events, necessitating advanced sampling techniques.*
 
 ## 📖 Overview
